@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/identity.svg" width="900" alt="Jack · xzpAM · Embodied AI Researcher · Computer Vision and AI Visualization" />
+<img src="./assets/identity.svg" width="900" alt="Jack · xzpAM · Robotics · Multimodal LLMs · AI Agents · World Models" />
 <br><br>
 <a href="https://github.com/xzpAM/S2-VLA"><img src="./assets/s2-vla.svg" width="84" alt="S²-VLA" /></a>
 <a href="https://doi.org/10.24963/ijcai.2026/695"><img src="./assets/paper.svg" width="129" alt="IJCAI 2026 paper" /></a>
