@@ -11,7 +11,5 @@
 <br><br>
 <img src="./assets/skills.svg" width="700" alt="Python, PyTorch, C++, C, Java, MATLAB, Docker, Git, LaTeX, Photoshop, Premiere Pro and After Effects" />
 <br><br>
-<img src="./assets/universe.svg" width="800" alt="RepoVerse · S²-VLA and iwind in orbit" />
-<br><br>
-<sub><a href="https://github.com/Jenesyx/pretty-github/tree/master/Aqua-Launch">Aqua Launch</a> · <a href="https://github.com/nimaldanyathk/repo-verse">RepoVerse</a> · <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a></sub>
+<sub><a href="https://github.com/Jenesyx/pretty-github/tree/master/Aqua-Launch">Aqua Launch</a> · <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a></sub>
 </div>

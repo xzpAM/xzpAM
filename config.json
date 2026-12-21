@@ -7,6 +7,5 @@
   "status": "Vision-language-action models for robotic manipulation",
   "website": "https://github.com/xzpAM/S2-VLA",
   "photo": "assets/profile-source.jpg",
-  "skills": ["Python", "PyTorch", "C++", "MATLAB", "Docker", "Git"],
-  "showcase": ["S2-VLA", "iwind"]
+  "skills": ["Python", "PyTorch", "C++", "MATLAB", "Docker", "Git"]
 }

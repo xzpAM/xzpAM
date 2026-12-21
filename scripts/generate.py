@@ -15,7 +15,6 @@ import html
 import json
 import os
 import random
-import subprocess
 import re
 import urllib.error
 import urllib.request
@@ -115,7 +114,6 @@ def profile_data(username: str) -> dict:
         if language:
             languages[language] = languages.get(language, 0) + 1
     return {
-        "repos": original,
         "public_repos": int(user.get("public_repos", len(repos))),
         "followers": int(user.get("followers", 0)),
         "following": int(user.get("following", 0)),
@@ -363,11 +361,6 @@ def main() -> int:
     (ASSETS / "identity.svg").write_text(identity_svg(cfg), encoding="utf-8")
     (ASSETS / "contributions.svg").write_text(contributions_svg(cfg, contribution), encoding="utf-8")
     (ASSETS / "signal.svg").write_text(signal_svg(cfg, profile, contribution), encoding="utf-8")
-    if not args.demo:
-        selected = {r["name"]: r for r in profile["repos"]}
-        planets = [selected[n] for n in cfg["showcase"] if n in selected]
-        subprocess.run(["node", "scripts/repo-verse/render.mjs"], cwd=ROOT,
-                       input=json.dumps(planets), text=True, check=True)
     print(f"Generated Aqua Launch assets for @{username}")
     return 0
 
